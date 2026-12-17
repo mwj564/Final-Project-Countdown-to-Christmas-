@@ -1,0 +1,94 @@
+html,body{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    width: 60%;
+    margin: 0 auto;
+
+}
+
+div.flex > img{
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    width:45%;
+}
+
+.flex{
+    display:flex;
+    justify-content: space-between;
+    padding: 0 16px;
+}
+
+.text-center {
+    text-align: center;
+    align-content: center;
+}
+
+.text-center-countdown{
+    text-align: center;
+    align-content: center;
+    width:55%;
+}
+
+.float-right{
+    justify-self:right;
+}
+
+section{
+    padding:16px;
+}
+
+section#top{
+    padding:32px;
+}
+
+header{
+    padding:0;
+    margin:0;
+    width:100%
+}
+
+figcaption {
+    align-content: left;
+    padding-left:32px;
+    padding-top:8px;
+}
+
+figure > img {
+    width:100%;
+    object-fit: cover;
+    margin:0;
+    padding:0;
+    height:160px;
+}
+
+figure{
+    margin:0px;
+}
+
+footer{
+    text-align: center;
+    padding:8px;
+    padding-bottom: 16px;
+}
+
+#tree{
+    float:right;
+    height:440px;
+    width:auto;
+    margin:16px;
+    margin-right:60px;
+}
+
+section#bottom{
+    padding:16px 32px;
+    display:flow-root
+}
+
+section#bottom > p{
+    text-indent: 32px;
+    line-height:2em;
+    font-size: 1.025em;
+}
